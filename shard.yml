@@ -1,0 +1,10 @@
+name: ara4530
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Dice & Luck in Games Planner — Local dice & luck in games planner with goals, tasks, deadlines and on-device reminders (ARA 4530, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4530:
+    main: src/main.cr
